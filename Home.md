@@ -1,1 +1,3 @@
-![Вид сайта](https://skr.sh/sGpMdHukC7J)Welcome to the portfolio wiki!
+![Вид сайта](https://skr.sh/i/091122/MdHukC7J.jpg?download=1&name=Скриншот%2010-11-2022%2000:42:53.jpg)
+
+Welcome to the portfolio wiki!
